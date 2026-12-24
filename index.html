@@ -221,6 +221,10 @@
       stroke-linejoin: round;
     }
 
+    .icon-btn svg[hidden] {
+      display: none;
+    }
+
     /* Editorial Top Greeting */
     .header-copy {
       position: absolute;
@@ -624,13 +628,14 @@
 
     .v-btn {
       flex: 1;
-      padding: 10px 12px;
+      padding: 10px 10px;
       border-radius: 999px;
       font-family: var(--sans);
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 500;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
+      white-space: nowrap;
       cursor: pointer;
       transition: background 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
     }
@@ -819,7 +824,7 @@
             </div>
 
             <div class="voucher-actions">
-              <button class="v-btn v-btn-primary" id="replayBtn" type="button">Rivedi la magia ✨</button>
+              <button class="v-btn v-btn-primary" id="replayBtn" type="button">✨ Rivedi</button>
               <button class="v-btn v-btn-ghost" id="admireBtn" type="button">Ammira l’albero</button>
             </div>
           </div>
